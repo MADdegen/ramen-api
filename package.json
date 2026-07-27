@@ -15,7 +15,7 @@
   "dependencies": {
     "@hono/graphql-server": "^0.4.1",
     "@hono/mcp": "^0.1.0",
-    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@modelcontextprotocol/sdk": "^1.26.0",
     "graphql": "^16.6.0",
     "hono": "^4.7.11",
     "zod": "^3.25.7"
@@ -26,8 +26,8 @@
     "@types/node": "^22.15.30",
     "eslint": "^8.56.0",
     "typescript": "^5.3.3",
-    "vitest": "~3.1.0",
-    "wrangler": "^4.19.1"
+    "vitest": "~3.2.6",
+    "wrangler": "^4.59.1"
   },
   "engines": {
     "node": ">=18"
